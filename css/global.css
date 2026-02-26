@@ -1,0 +1,56 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0  ;
+}
+
+:root {
+    --snitap-sun: #FFCD1E;
+    --snitap-sky-mid: #06B6D4;
+    --snitap-sky-light: #67E8F9;
+    --snitap-joy-mid: #DB2777;
+    --snitap-joy-light: #F472B6;
+    --snitap-leaf-mid: #16A34A;
+
+    --text: #000000;
+    --highlights: #000000;
+    --background:#FAFAFA;
+    
+    
+    --ff-base: 'Monteserrat', sans-serif;
+    --txt-small: 0.875rem;
+    --txt-base: 1rem;
+    --txt-large: 2.5rem;
+    --txt-xlarge: 4rem;
+
+    --fw-base: 400;
+    --fw-md: 500;
+    --fw-bold: 700;
+
+    
+
+    --px-lg: 1.5rem;
+    --py-base: 1.5rem;
+    --py-lg: 1.5rem;
+    --py-xl: 3rem;
+    
+}
+
+html {
+    font: 500 1rem/1.5 var(--ff-base);
+}
+
+h1, h2 {
+    font-family: 'Syne', sans-serif;
+}
+
+h1 {
+    font-size: var(--txt-xlarge);
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: var(--txt-large);
+    line-height: 1.20;
+}
