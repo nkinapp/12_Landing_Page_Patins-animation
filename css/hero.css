@@ -5,6 +5,7 @@
     margin-inline: auto;
 
     display: flex;
+    
     align-items: center;
     justify-content: space-between;
     overflow: hidden;
@@ -205,4 +206,14 @@
     100% { 
         transform: translateY(-15rem);
      }
+}
+
+@media (max-width: 500px) {
+    .hero {
+        flex-direction: column-reverse;
+
+        & .buttons {
+            flex-direction: column-reverse;
+        }
+    }
 }
